@@ -1,0 +1,1 @@
+"Sturdy-giggle" is not a standard English phrase. It appears to be an unusual or whimsical combination of two different words: "sturdy" and "giggle". The exact meaning depends on the context in which it's used, but a literal interpretation can offer some insight. 
